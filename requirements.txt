@@ -1,0 +1,8 @@
+opencv-python
+imutils
+numpy
+scikit-learn
+requests
+customtkinter==5.2.0
+Pillow==10.0.0
+face_recognition
